@@ -16,42 +16,42 @@ var APPQ_PLANS = [
     qs: [
       {
         q: 'Is the Primary Applicant or any Proposed Covered Person eligible for Medicaid or Medicare?',
-        ex: 'This asks if you or anyone on the plan can get Medicare or Medicaid right now. Medicare is usually for people 65 or older or with certain disabilities. Medicaid is the state program based on income.',
+        ex: 'Do you or anyone on this application qualify for Medicaid or Medicare?',
         ok: 'No'
       },
       {
         q: 'Is the Primary Applicant or any Proposed Covered Person now pregnant, an expectant parent, in the process of adopting, in the process of surrogate pregnancy or undergoing infertility treatment?',
-        ex: 'This asks if anyone on the plan is pregnant right now, expecting a baby, adopting, using a surrogate, or getting fertility treatment.',
+        ex: 'Is anyone on this application:\n- pregnant or an expectant parent\n- in the process of adopting\n- in the process of a surrogate pregnancy\n- or getting infertility treatment?',
         ok: 'No'
       },
       {
         q: 'Is the Primary Applicant or any Proposed Covered Person over 275 pounds if female or over 325 pounds if male?',
-        ex: 'This asks if any woman on the plan weighs more than 275 pounds, or any man more than 325 pounds.',
+        ex: 'Is any woman on this application over 275 pounds, or any man over 325 pounds?',
         ok: 'No'
       },
       {
         q: 'Will the Primary Applicant or any Proposed Covered Person have any other group major medical health insurance or individual major medical health insurance in force on the requested effective date?',
-        ex: 'This asks if anyone will still have other major medical insurance, like a job plan or a Marketplace plan, on the day this plan starts.',
+        ex: 'Will anyone on this application still have another major medical plan, through a group plan like work or an individual plan, active on the day this plan starts?',
         ok: 'No'
       },
       {
         q: "Within the last 5 years has the Primary Applicant or any Proposed Covered Person been diagnosed with, received treatment, abnormal test results, medication, consultation for, or had symptoms of: Insulin or medication dependent diabetes except gestational; stroke; transient ischemic attack (TIA); cancer, except basal cell skin cancer; malignant or benign tumor; Crohn's disease; ulcerative colitis; rheumatoid arthritis; systemic lupus; chronic obstructive pulmonary disease (COPD); emphysema; cystic fibrosis; hepatitis C; multiple sclerosis; muscular dystrophy; alcohol or drug abuse; bipolar disorder or schizophrenia; hospitalization for mental disorder or an eating disorder; or, any diseases or disorders of the following: liver; kidney; blood; pancreas; lung; brain; heart or circulatory including heart attack or catheterization?",
-        ex: 'In the last 5 years, has anyone on the plan been diagnosed, treated, taken medicine, seen a doctor, had abnormal test results, or had symptoms for anything on this list? If you are not sure about one, tell me which one and I will read it again.',
+        ex: "In the last 5 years, has anyone on this application been diagnosed with, treated for, had abnormal test results for, taken medication for, seen a doctor about, or had symptoms of any of these:\n1. Diabetes that needs insulin or medication (diabetes only during pregnancy doesn't count)\n2. Stroke, or a transient ischemic attack, also called a TIA or mini-stroke\n3. Cancer (except basal cell skin cancer)\n4. Any tumor, cancerous or not\n5. Crohn's disease or ulcerative colitis\n6. Rheumatoid arthritis or systemic lupus\n7. COPD, emphysema, or cystic fibrosis\n8. Hepatitis C\n9. Multiple sclerosis or muscular dystrophy\n10. Alcohol or drug abuse\n11. Bipolar disorder or schizophrenia\n12. A hospital stay for a mental disorder or an eating disorder\n13. Any disease or disorder of the liver, kidneys, blood, pancreas, lungs, brain, or heart and blood vessels, including a heart attack or a heart catheterization\n\nPause, then ask: Is that a yes or a no for anyone?",
         ok: 'No'
       },
       {
         q: 'Within the past 5 years, has the Primary Applicant or any Proposed Covered Person been diagnosed or treated by a physician or medical practitioner for: Acquired Immune Deficiency Syndrome (AIDS); AIDS Related Complex (ARC); or, tested positive for Human Immunodeficiency Virus (HIV)?',
-        ex: 'In the last 5 years, has anyone on the plan been diagnosed or treated for HIV or AIDS, or tested positive for HIV?',
+        ex: 'In the last 5 years, has anyone on this application been diagnosed with or treated by a doctor or medical provider for AIDS or AIDS Related Complex (ARC), or tested positive for HIV?',
         ok: 'No'
       },
       {
         q: 'If the Primary Applicant and all Proposed Covered Person(s) are United States citizens, please answer "No" to this question. If the Applicant or any Proposed Covered Person is not a United States Citizen, has that person resided outside the United States for more than 4 weeks over the last 12 months?',
-        ex: 'If everyone on the plan is a U.S. citizen, the answer is No. If someone is not a citizen, this asks if they lived outside the U.S. for more than 4 weeks in the last 12 months.',
+        ex: 'If everyone on this application is a U.S. citizen, the answer is No.\n\nIf anyone is not a U.S. citizen: has that person lived outside the U.S. for more than 4 weeks in the last 12 months?',
         ok: 'No'
       },
       {
         q: 'I acknowledge I have selected the optional Consecutive Short Term Medical Insurance Plan Amendment. In doing so, I understand: the Primary Applicant and all Proposed Covered Person(s) are selecting coverage with an auto reapply option that will allow an extension of coverage per the terms of the Amendment; benefit limits, deductible and coinsurance will reset each new Coverage Period; medical conditions covered during a prior Coverage Period may not be covered under a Subsequent Coverage Period; premiums may change at the start of each new Coverage Period; and, I may cancel at any time.',
-        ex: 'This option lets your coverage start a new period automatically. Each new period, the deductible and limits start over, a condition covered before may not be covered in the new period, and the price can change. You can cancel at any time.',
+        ex: "You chose the optional Consecutive Short Term Medical Insurance Plan Amendment. Do you understand that:\n1. Your coverage will automatically reapply so it can continue, under the Amendment's terms\n2. Your benefit limits, deductible, and coinsurance start over each new coverage period\n3. A condition that was covered in one period may not be covered in the next\n4. Your premium may change at the start of each new period\n5. You can cancel at any time",
         ok: 'Yes'
       }
     ]
