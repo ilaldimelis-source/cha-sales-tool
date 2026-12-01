@@ -1,6 +1,6 @@
 # CHA Plan Index
 
-Generated 2026-11-04 from the live NEO, FirstEnroll and Premier (FL) storefront lists. Update it through the monthly cha-plan-verify check, not by hand.
+Generated 2026-11-04 from the live NEO, FirstEnroll and Premier (FL) storefront lists. Updated 2026-12-01 by the monthly plan check. Update it through the monthly cha-plan-verify check, not by hand.
 
 - One row per plan or tier. Add-ons, discounts, dental and vision are left out.
 - Hidden in the app and left out: AWA SimpleShield, HealthEssential, HealthBoost, AdvantCare 50.
@@ -22,7 +22,7 @@ Generated 2026-11-04 from the live NEO, FirstEnroll and Premier (FL) storefront 
 | SmartChoice 3500 | SmartChoice | NEO | Limited | Active | [plans/smartchoice-3500.md](plans/smartchoice-3500.md) | Smart Choice 3500 Plan Doc 2025.pdf | 2026-11-04 |
 | Pinnacle STM Traditional | Pinnacle STM | NEO | STM | Active | [plans/pinnacle-stm-traditional.md](plans/pinnacle-stm-traditional.md) | Pinnacle STM Brochure.pdf | 2026-11-04 |
 | Allstate Essentials STM PPO | Allstate STM PPO | NEO, Premier | STM | Active | [plans/allstate-essentials-stm-ppo.md](plans/allstate-essentials-stm-ppo.md) | AHS_STMP_1513-7 brochure (Rev. 04/2026) | 2026-11-04 |
-| Allstate Enhanced STM PPO | Allstate STM PPO | NEO | STM | Active | [plans/allstate-enhanced-stm-ppo.md](plans/allstate-enhanced-stm-ppo.md) | AHS_STMP_1513-7 brochure (Rev. 04/2026) | 2026-11-04 |
+| Allstate Enhanced STM PPO | Allstate STM PPO | NEO, Premier | STM | Active | [plans/allstate-enhanced-stm-ppo.md](plans/allstate-enhanced-stm-ppo.md) | AHS_STMP_1513-7 brochure (Rev. 04/2026) | 2026-11-04 |
 | Allstate Copay Enhanced STM PPO | Allstate STM PPO | NEO, Premier | STM | Active | [plans/allstate-copay-enhanced-stm-ppo.md](plans/allstate-copay-enhanced-stm-ppo.md) | AHS_STMP_1513-7 brochure (Rev. 04/2026) | 2026-11-04 |
 | Allstate Health Guaranteed Issue STM PPO | Allstate STM PPO | Premier | STM | Active | NOT FOUND (no card: portal only, no PDF or e-sign on file) | portal only | not yet |
 | Allstate Health Access | Allstate Health Access | NEO | Limited | Active | [plans/allstate-health-access.md](plans/allstate-health-access.md) | Allstate Health Access_Brochure.pdf (AHS_ACS_1844-1, Rev. 09/2024) | 2026-11-04 |
@@ -36,6 +36,12 @@ Generated 2026-11-04 from the live NEO, FirstEnroll and Premier (FL) storefront 
 | Pinnacle Protect Plan 4 | Pinnacle Protect | NEO | Limited | Active | [plans/pinnacle-protect.md](plans/pinnacle-protect.md) | Pinnacle Protect Brochure V3.pdf | 2026-11-04 |
 | Access Health Traditional STM | Access Health STM | FirstEnroll | STM | Active | [plans/access-health-traditional.md](plans/access-health-traditional.md) | AccessHealthBrochure2.pdf | 2026-11-04 |
 | Access Health Lite STM | Access Health STM | FirstEnroll | STM | Active | [plans/access-health-lite.md](plans/access-health-lite.md) | AccessHealthBrochure2.pdf | 2026-11-04 |
+| Pax Health 1 | Pax Health | FirstEnroll | NOT SET | New (2026-12-01) | [plans/pax-health.md](plans/pax-health.md) | portal only | 2026-12-01 |
+| Pax Health 2 | Pax Health | FirstEnroll | NOT SET | New (2026-12-01) | [plans/pax-health.md](plans/pax-health.md) | portal only | 2026-12-01 |
+| Pax Health 3 | Pax Health | FirstEnroll | NOT SET | New (2026-12-01) | [plans/pax-health.md](plans/pax-health.md) | portal only | 2026-12-01 |
+| Pax Health 4 | Pax Health | FirstEnroll | NOT SET | New (2026-12-01) | [plans/pax-health.md](plans/pax-health.md) | portal only | 2026-12-01 |
+| Pax Health 5 | Pax Health | FirstEnroll | NOT SET | New (2026-12-01) | [plans/pax-health.md](plans/pax-health.md) | portal only | 2026-12-01 |
+| Pax Health Wellness | Pax Health | FirstEnroll | NOT SET | New (2026-12-01) | [plans/pax-health.md](plans/pax-health.md) | portal only | 2026-12-01 |
 | GHDP Wellness | GoodHealth (GHDP) | FirstEnroll | MEC | Active | [plans/ghdp-wellness.md](plans/ghdp-wellness.md) | MEC_GHDP_Wellness1.pdf | 2026-11-04 |
 | GHDP 1 | GoodHealth (GHDP) | FirstEnroll | MEC | Active | [plans/ghdp-1.md](plans/ghdp-1.md) | MEC_GHDP1_1.pdf (Dec 2024 GHDP-1 Summary of Benefits) | 2026-11-04 |
 | GHDP 2 | GoodHealth (GHDP) | FirstEnroll | MEC | Active | [plans/ghdp-2.md](plans/ghdp-2.md) | MEC_GHDP2_1.pdf | 2026-11-04 |
@@ -81,11 +87,11 @@ Generated 2026-11-04 from the live NEO, FirstEnroll and Premier (FL) storefront 
 | Paramount Plan 4 | BWA Paramount | FirstEnroll | Limited | Script held | [plans/paramount.md](plans/paramount.md) | portal only | not yet |
 | Paramount Plan 5 | BWA Paramount | FirstEnroll | Limited | Script held | [plans/paramount.md](plans/paramount.md) | portal only | not yet |
 | Paramount Plan 6 | BWA Paramount | FirstEnroll | Limited | Script held | [plans/paramount.md](plans/paramount.md) | portal only | not yet |
-| TDK 1 | TDK | FirstEnroll | MEC | Active | [plans/tdk-1.md](plans/tdk-1.md) | _CustomerBrochure_TDKPlan1.pdf | 2026-11-04 |
-| TDK 2 | TDK | FirstEnroll | MEC | Active | [plans/tdk-2.md](plans/tdk-2.md) | _CustomerBrochure_TDKPlan2.pdf | 2026-11-04 |
-| TDK 3 | TDK | FirstEnroll | MEC | Active | [plans/tdk-3.md](plans/tdk-3.md) | _CustomerBrochure_TDKPlan3.pdf | 2026-11-04 |
-| TDK 4 | TDK | FirstEnroll | MEC | Active | [plans/tdk-4.md](plans/tdk-4.md) | _CustomerBrochure_TDKPlan4.pdf | 2026-11-04 |
-| TDK 5 | TDK | FirstEnroll | MEC | Active | [plans/tdk-5.md](plans/tdk-5.md) | _CustomerBrochure_TDKPlan5.pdf | 2026-11-04 |
+| TDK 1 | TDK | FirstEnroll | MEC | Not on FirstEnroll storefront (2026-12-01) | [plans/tdk-1.md](plans/tdk-1.md) | _CustomerBrochure_TDKPlan1.pdf | 2026-11-04 |
+| TDK 2 | TDK | FirstEnroll | MEC | Not on FirstEnroll storefront (2026-12-01) | [plans/tdk-2.md](plans/tdk-2.md) | _CustomerBrochure_TDKPlan2.pdf | 2026-11-04 |
+| TDK 3 | TDK | FirstEnroll | MEC | Not on FirstEnroll storefront (2026-12-01) | [plans/tdk-3.md](plans/tdk-3.md) | _CustomerBrochure_TDKPlan3.pdf | 2026-11-04 |
+| TDK 4 | TDK | FirstEnroll | MEC | Not on FirstEnroll storefront (2026-12-01) | [plans/tdk-4.md](plans/tdk-4.md) | _CustomerBrochure_TDKPlan4.pdf | 2026-11-04 |
+| TDK 5 | TDK | FirstEnroll | MEC | Not on FirstEnroll storefront (2026-12-01) | [plans/tdk-5.md](plans/tdk-5.md) | _CustomerBrochure_TDKPlan5.pdf | 2026-11-04 |
 | BWA Americare Plan 2 | BWA Americare | FirstEnroll | Limited | Active | [plans/bwa-americare.md](plans/bwa-americare.md) | BWABrochurePlan2MBR-Americare2_REV.pdf | 2026-11-04 |
 | BWA Americare Plan 3 | BWA Americare | FirstEnroll | Limited | Active | [plans/bwa-americare.md](plans/bwa-americare.md) | BWABrochurePlan3MBR-Americare3_REV.pdf | 2026-11-04 |
 | BWA Americare Plan 4 | BWA Americare | FirstEnroll | Limited | Active | [plans/bwa-americare.md](plans/bwa-americare.md) | BWABrochurePlan4MBR-Americare4_REV.pdf | 2026-11-04 |
@@ -129,23 +135,25 @@ Generated 2026-11-04 from the live NEO, FirstEnroll and Premier (FL) storefront 
 | PrimeProtect Preferred | PrimeProtect | Premier | Fixed indemnity | Active | [plans/primeprotect.md](plans/primeprotect.md) | portal only | 2026-11-04 |
 | PrimeProtect Premium | PrimeProtect | Premier | Fixed indemnity | Active | [plans/primeprotect.md](plans/primeprotect.md) | portal only | 2026-11-04 |
 | PrimeProtect Platinum | PrimeProtect | Premier | Fixed indemnity | Active | [plans/primeprotect.md](plans/primeprotect.md) | portal only | 2026-11-04 |
-| RiseHealth STM Traditional | RiseHealth STM | Premier | STM | Not on FL storefront | [plans/risehealth.md](plans/risehealth.md) | portal only | not yet |
-| RiseHealth STM Lite Plus | RiseHealth STM | Premier | STM | Not on FL storefront | [plans/risehealth.md](plans/risehealth.md) | portal only | not yet |
-| RiseHealth STM Lite | RiseHealth STM | Premier | STM | Not on FL storefront | [plans/risehealth.md](plans/risehealth.md) | portal only | not yet |
+| RiseHealth STM Traditional | RiseHealth STM | Premier | STM | Active | [plans/risehealth.md](plans/risehealth.md) | portal only | 2026-12-01 (partial) |
+| RiseHealth STM Lite Plus | RiseHealth STM | Premier | STM | Active | [plans/risehealth.md](plans/risehealth.md) | portal only | 2026-12-01 (partial) |
+| RiseHealth STM Lite | RiseHealth STM | Premier | STM | Active | [plans/risehealth.md](plans/risehealth.md) | portal only | 2026-12-01 (partial) |
 
 ## Counts
 
-- Rows: 121 (Active 112, Script held 6, Not on FL storefront 3)
-- By platform: NEO 20, FirstEnroll 63, Premier 36, on both NEO and Premier 2
-- Card files still to write: allstate-guaranteed-issue-stm-ppo, ghdp-1, ghdp-2, ghdp-3, ghdp-4, ghdp-5, ghdp-wellness, smartchoice-2500, smartchoice-3000, smartchoice-3500, tdk-1, tdk-2, tdk-3, tdk-4, tdk-5
+- Rows: 127 (Active 110, New 6, Script held 6, Not on FirstEnroll storefront 5)
+- By platform (rows that list each platform): NEO 22, FirstEnroll 69, Premier 39; on both NEO and Premier 3
+- Card files still to write: allstate-guaranteed-issue-stm-ppo (pax-health.md added 2026-12-01; risehealth.md is partial), ghdp-1, ghdp-2, ghdp-3, ghdp-4, ghdp-5, ghdp-wellness, smartchoice-2500, smartchoice-3000, smartchoice-3500, tdk-1, tdk-2, tdk-3, tdk-4, tdk-5
 
 ## Notes
 
 - Paramount Plans 1-6: script held until Plans 2-6 are verified. Plans 4-6 booklets are linked on the storefront but none is on file.
 - Allstate Essentials and Copay Enhanced STM PPO are sold on both NEO and Premier, so each has one row.
 - NexusCare Base, NexusCare PPO and CrownPoint also have child-only versions on the Premier storefront. They are covered by the same cards.
-- TDK is on FirstEnroll today and is not on the NEO storefront, although old NEO TDK e-signs exist (Sep/Oct 2026).
+- TDK 1-5 are not on the FirstEnroll storefront as of 2026-12-01 (they were on 2026-11-04) and are not on the NEO storefront. Rows and cards are kept. Confirm with FirstEnroll before quoting TDK.
 - BWA Americare, Health Choice Silver and Pinnacle Protect Plan 1 are not on the NEO storefront. Americare and Health Choice Silver are listed here from FirstEnroll. Pinnacle Protect Plan 1 is not sold.
 - Health Choice Silver is labelled "Over 65" on the FirstEnroll storefront.
 - AWA TrueHealth: the MEC_TrueHealth SPD files on Drive describe a different product and are not used, so it is portal only.
-- RiseHealth STM is not on the FL Premier storefront as of 2026-11-04. Check other states before selling it.
+- RiseHealth STM (Traditional, Lite Plus, Lite) is on the FL Premier storefront as of 2026-12-01 (it was not on 2026-11-04). Its card is portal-only and partial.
+- Pax Health 1-5 and Pax Health Wellness are new on FirstEnroll as of 2026-12-01 (ERISA plan, sponsor Shoppers Statistics & Research, Corp.). Card is portal-only; On Call type not set yet.
+- Allstate Enhanced STM PPO is on the FL Premier storefront as well as NEO (seen 2026-12-01).
