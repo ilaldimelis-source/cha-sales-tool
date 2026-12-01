@@ -4,7 +4,7 @@ Unattended scheduled run. No client details recorded.
 
 ## Storefronts (seen 2026-12-01)
 
-- NEO (agent 974021): core plan list unchanged vs PLAN_INDEX (2026-11-04).
+- NEO (agent 974021): core plan list unchanged vs PLAN_INDEX (2026-11-04) at the first look (about 13:00 UTC). Re-checked about 14:10 UTC at the owner's request: SmartChoice 1500, 2500, 3000 and 3500 are no longer listed. Every other NEO core plan is still there.
 - FirstEnroll (agent 974358): ADDED Pax Health 1, 2, 3, 4, 5 and Pax Health Wellness. MISSING TDK 1-5 (no TDK product on the storefront). Everything else unchanged.
 - Premier (FL): RiseHealth STM, Lite Plus and Lite now listed (were not on 2026-11-04). Allstate Health Enhanced STM PPO listed (index had it as NEO only; card already said Premier too). Other core plans unchanged.
 

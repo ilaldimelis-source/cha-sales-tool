@@ -16,10 +16,10 @@ Generated 2026-11-04 from the live NEO, FirstEnroll and Premier (FL) storefront 
 | Harbor STM Secure | Harbor STM | NEO | STM | Active | [plans/harbor-stm-secure.md](plans/harbor-stm-secure.md) | HarborSTM Brochure 0827 (2026) | 2026-11-04 |
 | WB Choice | WB Choice / Select | NEO | Limited | Active | [plans/wb-choice.md](plans/wb-choice.md) | WB_Choice___Select_-_Member_Guide.pdf | 2026-11-04 |
 | WB Select | WB Choice / Select | NEO | Limited | Active | [plans/wb-select.md](plans/wb-select.md) | WB_Choice___Select_-_Member_Guide.pdf | 2026-11-04 |
-| SmartChoice 1500 | SmartChoice | NEO | Limited | Active | [plans/smartchoice-1500.md](plans/smartchoice-1500.md) | Smart Choice 1500 Plan Doc 2025.pdf | 2026-11-04 |
-| SmartChoice 2500 | SmartChoice | NEO | Limited | Active | [plans/smartchoice-2500.md](plans/smartchoice-2500.md) | Smart Choice 2500 Plan Doc 2025.pdf | 2026-11-04 |
-| SmartChoice 3000 | SmartChoice | NEO | Limited | Active | [plans/smartchoice-3000.md](plans/smartchoice-3000.md) | Smart Choice 3000 Plan Doc 2025.pdf | 2026-11-04 |
-| SmartChoice 3500 | SmartChoice | NEO | Limited | Active | [plans/smartchoice-3500.md](plans/smartchoice-3500.md) | Smart Choice 3500 Plan Doc 2025.pdf | 2026-11-04 |
+| SmartChoice 1500 | SmartChoice | NEO | Limited | Not on NEO storefront (2026-12-01) | [plans/smartchoice-1500.md](plans/smartchoice-1500.md) | Smart Choice 1500 Plan Doc 2025.pdf | 2026-11-04 |
+| SmartChoice 2500 | SmartChoice | NEO | Limited | Not on NEO storefront (2026-12-01) | [plans/smartchoice-2500.md](plans/smartchoice-2500.md) | Smart Choice 2500 Plan Doc 2025.pdf | 2026-11-04 |
+| SmartChoice 3000 | SmartChoice | NEO | Limited | Not on NEO storefront (2026-12-01) | [plans/smartchoice-3000.md](plans/smartchoice-3000.md) | Smart Choice 3000 Plan Doc 2025.pdf | 2026-11-04 |
+| SmartChoice 3500 | SmartChoice | NEO | Limited | Not on NEO storefront (2026-12-01) | [plans/smartchoice-3500.md](plans/smartchoice-3500.md) | Smart Choice 3500 Plan Doc 2025.pdf | 2026-11-04 |
 | Pinnacle STM Traditional | Pinnacle STM | NEO | STM | Active | [plans/pinnacle-stm-traditional.md](plans/pinnacle-stm-traditional.md) | Pinnacle STM Brochure.pdf | 2026-11-04 |
 | Allstate Essentials STM PPO | Allstate STM PPO | NEO, Premier | STM | Active | [plans/allstate-essentials-stm-ppo.md](plans/allstate-essentials-stm-ppo.md) | AHS_STMP_1513-7 brochure (Rev. 04/2026) | 2026-11-04 |
 | Allstate Enhanced STM PPO | Allstate STM PPO | NEO, Premier | STM | Active | [plans/allstate-enhanced-stm-ppo.md](plans/allstate-enhanced-stm-ppo.md) | AHS_STMP_1513-7 brochure (Rev. 04/2026) | 2026-11-04 |
@@ -141,7 +141,7 @@ Generated 2026-11-04 from the live NEO, FirstEnroll and Premier (FL) storefront 
 
 ## Counts
 
-- Rows: 127 (Active 110, New 6, Script held 6, Not on FirstEnroll storefront 5)
+- Rows: 127 (Active 106, New 6, Script held 6, Not on FirstEnroll storefront 5, Not on NEO storefront 4)
 - By platform (rows that list each platform): NEO 22, FirstEnroll 69, Premier 39; on both NEO and Premier 3
 - Card files still to write: allstate-guaranteed-issue-stm-ppo (pax-health.md added 2026-12-01; risehealth.md is partial), ghdp-1, ghdp-2, ghdp-3, ghdp-4, ghdp-5, ghdp-wellness, smartchoice-2500, smartchoice-3000, smartchoice-3500, tdk-1, tdk-2, tdk-3, tdk-4, tdk-5
 
@@ -157,3 +157,4 @@ Generated 2026-11-04 from the live NEO, FirstEnroll and Premier (FL) storefront 
 - RiseHealth STM (Traditional, Lite Plus, Lite) is on the FL Premier storefront as of 2026-12-01 (it was not on 2026-11-04). Its card is portal-only and partial.
 - Pax Health 1-5 and Pax Health Wellness are new on FirstEnroll as of 2026-12-01 (ERISA plan, sponsor Shoppers Statistics & Research, Corp.). Card is portal-only; On Call type not set yet.
 - Allstate Enhanced STM PPO is on the FL Premier storefront as well as NEO (seen 2026-12-01).
+- SmartChoice 1500, 2500, 3000 and 3500 were on the NEO storefront at the start of the 2026-12-01 check and were gone when it was re-checked about 14:10 UTC the same day. Rows and cards are kept. Confirm with NEO before quoting SmartChoice.
