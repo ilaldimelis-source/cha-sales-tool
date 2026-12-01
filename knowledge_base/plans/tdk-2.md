@@ -2,7 +2,7 @@
 plan: TDK 2
 tiers: [TDK 2]
 family: TDK (1 / 2 / 3 / 4 / 5)
-platform: FirstEnroll (manage.firstenroll.com, agent 974358); not on the NEO storefront as of 2026-11-04 (older NEO e-signs exist)
+platform: FirstEnroll (manage.firstenroll.com, agent 974358); NOT on the FirstEnroll storefront as of 2026-12-01 (was on 2026-11-04); not on the NEO storefront (older NEO e-signs exist)
 plan_type: Limited health and wellness plan, ERISA self-funded employee benefit plan (Working Owner); meets MEC but not creditable coverage; not major medical
 carrier_underwriter: NOT FOUND (ERISA plan; no insurer named)
 administrator: Detego Health, LLC (benefits and claims administrator, Omaha NE)

@@ -2,7 +2,7 @@
 plan: SmartChoice 3500
 tiers: [SmartChoice 3500]
 family: SmartChoice (1500 / 2500 / 3000 / 3500)
-platform: NEO (1enrollment.com, agent 974021)
+platform: NEO (1enrollment.com, agent 974021); NOT on the NEO storefront as of 2026-12-01 (re-check about 14:10 UTC; it was listed earlier that day)
 plan_type: Limited medical, self-funded group plan (Working Owner); not MEC, not ACA
 carrier_underwriter: NOT FOUND (self-funded; no insurer named)
 administrator: Detego Health, LLC (claims)
