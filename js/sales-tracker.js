@@ -40,10 +40,10 @@ var _stEntryModalState = null;
 // D = Deals (core plan sales). A = Add-ons.
 // Both targets must be hit to unlock the bonus for that tier.
 var ST_BONUS_TIERS = [
-  { deals: 20, addons: 20, bonus: 250 },
-  { deals: 25, addons: 25, bonus: 500 },
-  { deals: 30, addons: 30, bonus: 750 },
-  { deals: 35, addons: 35, bonus: 1000 }
+  { deals: 15, addons: 15, bonus: 250 },
+  { deals: 20, addons: 20, bonus: 500 },
+  { deals: 25, addons: 25, bonus: 750 },
+  { deals: 30, addons: 30, bonus: 1000 }
 ];
 
 window.CHA_BONUS_TIERS_FOR_DASH = ST_BONUS_TIERS;
