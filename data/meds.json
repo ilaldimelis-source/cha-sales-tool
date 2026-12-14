@@ -1,6 +1,6 @@
 {
   "source": "pap-lookup.com (Ventec SW LLC)",
-  "asOf": "Oct 16 2026",
+  "asOf": "Dec 14 2026",
   "fpl": {
     "base": {
       "48": 15960,
@@ -60,6 +60,7 @@
     ["Avastin", "Genentech", 600],
     ["Avsola", "Amgen", 300],
     ["Avycaz", "Abbvie", 600],
+    ["Ayvakit", "Your Blueprint", 300],
     ["Basaglar", "Lilly Cares", 400],
     ["Belsomra", "Merck", 400],
     ["Benlysta", "GSK", 300],
@@ -315,6 +316,7 @@
     ["Revlimid", "Bristol", 300],
     ["Rexulti", "Otsuka", 400],
     ["Reyvow", "Lilly Cares", 300],
+    ["Rhapsido", "Novartis", 400],
     ["Riabni", "Amgen", 300],
     ["Ridaura", "Legacy", 300],
     ["Rinvoq", "Abbvie", 400],
@@ -383,7 +385,6 @@
     ["Trintellix", "Help At Hand / Takeda", 500],
     ["Triumeq", "Viiv", 500],
     ["Trizivir", "Viiv", 500],
-    ["Trulance", "Bausch Health", 300],
     ["Trulicity", "Lilly Cares", 300],
     ["Turalio", "Daiichi", 200],
     ["Tykerb", "Novartis", 300],
