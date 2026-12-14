@@ -1301,6 +1301,18 @@ CW_FAMS.push(
     )
   },
   {
+    name: 'Pax Health',
+    qr: 'Pax Health',
+    type: 'Limited',
+    platform: 'FirstEnroll',
+    aqTodo:
+      'Not checked yet. Pax Health was added to the FirstEnroll storefront in Dec 2026. Check the application on the portal.',
+    tiers: cwTiers(['1', '2', '3', '4', '5', 'Wellness'], function (t) {
+      if (t === 'Wellness') return '';
+      return Number(t) <= 3 ? 'Pax Health 1, 2, 3' : 'Pax Health 4, 5';
+    })
+  },
+  {
     name: 'TVP Health',
     qr: 'TVP Health',
     type: 'MEC',
@@ -1334,6 +1346,21 @@ CW_FAMS.push(
     Object.keys(x).forEach(function (k) {
       f[k] = x[k];
     });
+  });
+})();
+
+// TDK and SmartChoice are no longer on the NEO or FirstEnroll storefronts
+// (Dec 14 2026). Their scripts stay in call-playbook.js untouched and are
+// only kept off the Scripts tab. PLAN_SCRIPTS loads before this file.
+(function () {
+  var retired = [
+    'TDK 1,2,3 (Need Primary SSN)',
+    'TDK 4,5 (Need Primary SSN)',
+    'NEO Smart Choice'
+  ];
+  if (typeof PLAN_SCRIPTS === 'undefined' || !PLAN_SCRIPTS.filter) return;
+  PLAN_SCRIPTS = PLAN_SCRIPTS.filter(function (sc) {
+    return retired.indexOf(sc.name) === -1;
   });
 })();
 
@@ -3653,7 +3680,7 @@ function cwStartHtml() {
     '<div class="cwg cwg-home"><div class="cwg-wrap">' +
     '<section class="cwg-panel cwg-hero"><div class="cwg-logo"><img src="logo.png" alt="Central Health Advisors"></div><h2>' +
     cwEsc(cwGreeting()) +
-    '</h2><p>Which plan are you selling?</p><label class="cwg-sr" for="cw-q">Find a plan</label><div class="cwg-search"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="cw-q" type="search" autocomplete="off" spellcheck="false" placeholder="sc 1500, harbor access, tdk 3" value="' +
+    '</h2><p>Which plan are you selling?</p><label class="cwg-sr" for="cw-q">Find a plan</label><div class="cwg-search"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="cw-q" type="search" autocomplete="off" spellcheck="false" placeholder="harbor access, goodhealth 2, pax 3" value="' +
     cwEsc(cwState.q) +
     '"></div></section>' +
     (cwState.q || cwState.homeType ? cwHomeListHtml() : cwHomeIdleHtml()) +

@@ -1195,7 +1195,7 @@ var SR_SEARCH_RECENT_KEY = 'chaGlobalSearchRecent';
 var SR_SEARCH_POPULAR = [
   'copay',
   'waiting period',
-  'NEO Smart Choice',
+  'Harbor STM',
   'pre-existing',
   'First Health',
   'hospital',
