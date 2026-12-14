@@ -17,6 +17,7 @@ Plan IDs must match exactly between plan-registry.js and plan-data.js
 */
 
 // platform: NEO (1enrollment.com) or FirstEnroll (manage.firstenroll.com). Lineup per storefronts, Oct 15 2026.
+// Dec 14 2026: TDK 1-5 and SmartChoice are no longer on the NEO or FirstEnroll storefronts (active: false). Pax Health 1-5 and Wellness added (FirstEnroll).
 var CHA_PLAN_REGISTRY = [
   {
     id: 'ghdpwellness',
@@ -107,7 +108,7 @@ var CHA_PLAN_REGISTRY = [
     network: 'First Health',
     enrollUrl: 'https://manage.firstenroll.com/index.cfm?id=974358',
     pdfFile: 'TDK_Promo_Combined.pdf',
-    active: true
+    active: false
   },
   {
     id: 'tdk2',
@@ -120,7 +121,7 @@ var CHA_PLAN_REGISTRY = [
     network: 'First Health',
     enrollUrl: 'https://manage.firstenroll.com/index.cfm?id=974358',
     pdfFile: 'TDK_Promo_Combined.pdf',
-    active: true
+    active: false
   },
   {
     id: 'tdk3',
@@ -133,7 +134,7 @@ var CHA_PLAN_REGISTRY = [
     network: 'First Health',
     enrollUrl: 'https://manage.firstenroll.com/index.cfm?id=974358',
     pdfFile: 'TDK_Promo_Combined.pdf',
-    active: true
+    active: false
   },
   {
     id: 'tdk4',
@@ -146,7 +147,7 @@ var CHA_PLAN_REGISTRY = [
     network: 'First Health',
     enrollUrl: 'https://manage.firstenroll.com/index.cfm?id=974358',
     pdfFile: 'TDK_Promo_Combined.pdf',
-    active: true
+    active: false
   },
   {
     id: 'tdk5',
@@ -159,8 +160,93 @@ var CHA_PLAN_REGISTRY = [
     network: 'First Health',
     enrollUrl: 'https://manage.firstenroll.com/index.cfm?id=974358',
     pdfFile: 'TDK_Promo_Combined.pdf',
+    active: false
+  },
+  {
+    id: 'pax1',
+    name: 'Pax Health 1',
+    type: 'Limited',
+    group: 'Pax Health',
+    tier: 1,
+    platform: 'FirstEnroll',
+    carrier:
+      'Not listed on FirstEnroll Info page (plan sponsor: Shoppers Statistics & Research, Corp.)',
+    network: 'First Health Limited Benefit Network (NJ and NY: MagnaCare)',
+    enrollUrl: 'https://manage.firstenroll.com/index.cfm?id=974358',
+    pdfFile: '',
     active: true
   },
+  {
+    id: 'pax2',
+    name: 'Pax Health 2',
+    type: 'Limited',
+    group: 'Pax Health',
+    tier: 2,
+    platform: 'FirstEnroll',
+    carrier:
+      'Not listed on FirstEnroll Info page (plan sponsor: Shoppers Statistics & Research, Corp.)',
+    network: 'First Health Limited Benefit Network (NJ and NY: MagnaCare)',
+    enrollUrl: 'https://manage.firstenroll.com/index.cfm?id=974358',
+    pdfFile: '',
+    active: true
+  },
+  {
+    id: 'pax3',
+    name: 'Pax Health 3',
+    type: 'Limited',
+    group: 'Pax Health',
+    tier: 3,
+    platform: 'FirstEnroll',
+    carrier:
+      'Not listed on FirstEnroll Info page (plan sponsor: Shoppers Statistics & Research, Corp.)',
+    network: 'First Health Limited Benefit Network (NJ and NY: MagnaCare)',
+    enrollUrl: 'https://manage.firstenroll.com/index.cfm?id=974358',
+    pdfFile: '',
+    active: true
+  },
+  {
+    id: 'pax4',
+    name: 'Pax Health 4',
+    type: 'Limited',
+    group: 'Pax Health',
+    tier: 4,
+    platform: 'FirstEnroll',
+    carrier:
+      'Not listed on FirstEnroll Info page (plan sponsor: Shoppers Statistics & Research, Corp.)',
+    network: 'First Health Limited Benefit Network (NJ and NY: MagnaCare)',
+    enrollUrl: 'https://manage.firstenroll.com/index.cfm?id=974358',
+    pdfFile: '',
+    active: true
+  },
+  {
+    id: 'pax5',
+    name: 'Pax Health 5',
+    type: 'Limited',
+    group: 'Pax Health',
+    tier: 5,
+    platform: 'FirstEnroll',
+    carrier:
+      'Not listed on FirstEnroll Info page (plan sponsor: Shoppers Statistics & Research, Corp.)',
+    network: 'First Health Limited Benefit Network (NJ and NY: MagnaCare)',
+    enrollUrl: 'https://manage.firstenroll.com/index.cfm?id=974358',
+    pdfFile: '',
+    active: true
+  },
+  {
+    id: 'paxwellness',
+    name: 'Pax Health Wellness',
+    type: 'Limited',
+    group: 'Pax Health',
+    tier: 0,
+    platform: 'FirstEnroll',
+    carrier:
+      'Not listed on FirstEnroll Info page (plan sponsor: Shoppers Statistics & Research, Corp.)',
+    network: 'First Health Limited Benefit Network (NJ and NY: MagnaCare)',
+    enrollUrl: 'https://manage.firstenroll.com/index.cfm?id=974358',
+    pdfFile: '',
+    active: true
+  },
+
   {
     id: 'accesshealth',
     name: 'Access Health STM',
@@ -416,7 +502,7 @@ var CHA_PLAN_REGISTRY = [
     network: 'First Health EPO',
     enrollUrl: 'https://www.1enrollment.com/index.cfm?id=974021',
     pdfFile: 'Smart_Choice_2500_Plan_Doc_2025__.pdf',
-    active: true
+    active: false
   },
   {
     id: 'goodlifewbchoice',

@@ -999,5 +999,12 @@ var CW_DISC = {
       bill: 'Your first payment is $___: $___ Harmony Care insurance premium, $___ NCE membership, $___ one-time, non-refundable NCE enrollment fee, $___ add-on, if any. Then $___ a month. Your statement shows FirstEnroll.'
     }
   },
-  hide: ['AWA SimpleShield', 'HealthEssential', 'HealthBoost', 'AdvantCare 50']
+  hide: [
+    'AWA SimpleShield',
+    'HealthEssential',
+    'HealthBoost',
+    'AdvantCare 50',
+    'TDK',
+    'SmartChoice'
+  ]
 };

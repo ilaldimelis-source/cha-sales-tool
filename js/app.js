@@ -312,8 +312,7 @@ var PAGE_CONFIG = {
   scripts: {
     label: 'Scripts',
     subs: [
-      { id: 'planscripts', label: 'Plan Scripts', render: renderPlanScripts },
-      { id: 'docusign', label: 'SmartChoice DocuSign' }
+      { id: 'planscripts', label: 'Plan Scripts', render: renderPlanScripts }
     ]
   },
   networkguide: {
@@ -742,11 +741,6 @@ function chaDashWidgetsHtml() {
     '<button type="button" class="dash-cc-action" onclick="chaDashOpenFirstHealthSearch()">' +
     ic(globe) +
     '<span>FirstHealth Search</span></button>' +
-    '<button type="button" class="dash-cc-action ds-home-tile" onclick="goToDocusignWalkthrough(event)">' +
-    ic(
-      '<path d="M3 4h13a2 2 0 0 1 2 2v14l-4-2-4 2-4-2-4 2V6a2 2 0 0 1 2-2z"/><path d="M7 8h7M7 12h7"/>'
-    ) +
-    '<span>SmartChoice DocuSign</span></button>' +
     '</div></div>' +
     '</div>'
   );
@@ -1224,7 +1218,7 @@ function renderDashboardLookupCard() {
   html +=
     '<svg class="home-srch-ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>';
   html +=
-    '<input id="dashLookupSearch" type="text" placeholder="Type a plan: tdk 3, harbor access, smart choice" oninput="dashLookupFilter(this.value)" autocomplete="off" aria-label="Plan lookup">';
+    '<input id="dashLookupSearch" type="text" placeholder="Type a plan: goodhealth 3, harbor access, pax 2" oninput="dashLookupFilter(this.value)" autocomplete="off" aria-label="Plan lookup">';
   html += '<span class="dash-lookup-kbd">Ctrl + L</span>';
   html +=
     '<div id="dashLookupSuggest" class="dash-lookup-suggest" style="display:none" role="listbox" aria-label="Matching plans"></div>';

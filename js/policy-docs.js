@@ -9,6 +9,7 @@ var _pdSearchTimer;
 
 function _pdIsDisplayablePlan(p) {
   if (!p) return false;
+  if (typeof PD_HIDDEN_IDS !== 'undefined' && PD_HIDDEN_IDS[p.id]) return false;
   var id = String(p.id || '').toLowerCase();
   var type = String(p.type || '').toLowerCase();
   var carrier = String(p.carrier || '').trim();
@@ -30,7 +31,11 @@ var PD_HIDDEN_IDS = {
   allstateplans: true,
   pinnaclehi: true,
   pinnaclecriticalcaresa: true,
-  americanfinancialci: true
+  americanfinancialci: true,
+  // Dec 14 2026: no longer on the NEO or FirstEnroll storefronts.
+  tdk13: true,
+  tdk45: true,
+  smartchoice: true
 };
 
 var PD_GROUP_OVERRIDE = {
@@ -69,7 +74,10 @@ var PD_PLATFORM = {
   sigmacare: 'FirstEnroll',
   healthchoicesilver: 'FirstEnroll',
   bwapara: 'FirstEnroll',
-  bwaamericare: 'FirstEnroll'
+  bwaamericare: 'FirstEnroll',
+  pax13: 'FirstEnroll',
+  pax45: 'FirstEnroll',
+  paxwellness: 'FirstEnroll'
 };
 
 // Cards for current plans that have a plan profile but no POLICY_DOCS row.
@@ -102,6 +110,146 @@ var PD_EXTRA_DOCS = [
     benefits: [],
     limitations: [],
     waitingPeriods: [],
+    preEx: ''
+  },
+  {
+    id: 'pax13',
+    name: 'Pax Health 1-3',
+    group: 'Limited',
+    type: 'Limited',
+    carrier:
+      'Not listed on the FirstEnroll Info page (plan sponsor: Shoppers Statistics & Research, Corp.)',
+    network:
+      'First Health Limited Benefit Network (NJ and NY: MagnaCare Network)',
+    assoc: 'Not listed on the FirstEnroll Info page',
+    source: '',
+    planNotes:
+      'Pax Health 1-3. Portal: an ERISA plan sponsored by Shoppers Statistics & Research, Corp. for part-time remote survey completion associates. Facts below are the FirstEnroll Info tab, read Dec 14 2026. Underwriter, administrator, billing name on statements and waiting periods are NOT LISTED on the portal and are not stated here.',
+    benefits: [
+      {
+        category: 'Doctor Visits',
+        items: [
+          'Pax 1: Primary care $25 copay -- 3 visits/yr -- $150 max/visit',
+          'Pax 1: Specialist or urgent care $50 copay -- 1 visit/yr -- $300 max/visit',
+          'Pax 2: Primary care $25 copay -- 4 visits/yr -- $150 max/visit',
+          'Pax 2: Specialist or urgent care $50 copay -- 2 visits/yr -- $300 max/visit',
+          'Pax 3: Primary care $25 copay -- 4 visits/yr -- $150 max/visit',
+          'Pax 3: Specialist or urgent care $50 copay -- 4 visits/yr -- $300 max/visit'
+        ]
+      },
+      {
+        category: 'Hospital',
+        items: [
+          'Pax 1: $1,000 per day -- up to $5,000 per year -- 12/12 pre-ex applies',
+          'Pax 2: $1,000 per day -- up to $10,000 per year -- 12/12 pre-ex applies',
+          'Pax 3: $1,000 per day -- up to $15,000 per year -- 12/12 pre-ex applies',
+          'Pax 3: Surgery $1,500 per year -- up to $4,500 per year (portal wording)',
+          'Pax 1 and 2: no surgery row on the portal'
+        ]
+      },
+      {
+        category: 'Telemedicine',
+        items: ['Pax 1-3: $0 consult fee -- unlimited']
+      },
+      {
+        category: 'Prescriptions',
+        items: [
+          'Pax 1: Discount prescriptions only, no brand coverage',
+          'Pax 2: Generic $0 copay unlimited -- preferred generic $5 copay unlimited -- Prescription Assistance Program for specialty drugs',
+          'Pax 3: Generic $0 -- preferred generic $5 -- non-preferred generic $5-$10 retail -- brand $40 retail -- $150 monthly Rx limit per person'
+        ]
+      }
+    ],
+    limitations: [
+      'Pre-existing conditions are excluded for 12 months for hospitalization',
+      'Specialty drugs are excluded',
+      'Other exclusions per plan document',
+      'Summary is for marketing purposes only; see the Summary of Benefits and the certificate'
+    ],
+    waitingPeriods: ['Not listed on the FirstEnroll Info page'],
+    preEx: '12 months for hospitalization (portal: 12/12 pre-ex applies)'
+  },
+  {
+    id: 'pax45',
+    name: 'Pax Health 4-5',
+    group: 'Limited',
+    type: 'Limited',
+    carrier:
+      'Not listed on the FirstEnroll Info page (plan sponsor: Shoppers Statistics & Research, Corp.)',
+    network:
+      'First Health Limited Benefit Network (NJ and NY: MagnaCare Network)',
+    assoc: 'Not listed on the FirstEnroll Info page',
+    source: '',
+    planNotes:
+      'Pax Health 4-5. Facts below are the FirstEnroll Info tab, read Dec 14 2026. Underwriter, administrator, billing name on statements and waiting periods are NOT LISTED on the portal and are not stated here.',
+    benefits: [
+      {
+        category: 'Doctor Visits',
+        items: [
+          'Pax 4 and 5: Wellness exam $25 copay -- 1 visit/yr -- $150 max/visit',
+          'Pax 4: Primary care $50 copay -- 4 visits/yr -- $150 max/visit',
+          'Pax 4: Specialist or urgent care $75 copay -- 4 visits/yr -- $300 max/visit',
+          'Pax 5: Primary care $50 copay -- 5 visits/yr -- $150 max/visit',
+          'Pax 5: Specialist or urgent care $75 copay -- 5 visits/yr -- $300 max/visit'
+        ]
+      },
+      {
+        category: 'Hospital',
+        items: [
+          'Pax 4: $1,000 per day -- up to $10,000 per year -- 12/12 pre-ex applies',
+          'Pax 5: $1,500 per day -- up to $15,000 per year -- 12/12 pre-ex applies',
+          'Pax 4: Surgery $1,000 per year -- up to $2,000 per year (portal wording)',
+          'Pax 5: Surgery $1,500 per year -- up to $4,500 per year (portal wording)',
+          'Pax 4 and 5: Emergency room (if admitted) $1,000 per incident',
+          'Pax 4 and 5: Ambulance (if admitted) $500 per incident'
+        ]
+      },
+      {
+        category: 'Prescriptions',
+        items: [
+          'Pax 4: Generic $0 copay -- preferred generic $5 copay -- brand $40 retail',
+          'Pax 5: Generic $0 copay -- preferred generic $5 copay -- brand $40 retail -- $150 monthly Rx limit per person'
+        ]
+      }
+    ],
+    limitations: [
+      'Pre-existing conditions are excluded for 12 months for hospitalization',
+      'Specialty drugs are excluded',
+      'Other exclusions per plan document',
+      'Summary is for marketing purposes only; see the Summary of Benefits and the certificate'
+    ],
+    waitingPeriods: ['Not listed on the FirstEnroll Info page'],
+    preEx: '12 months for hospitalization (portal: 12/12 pre-ex applies)'
+  },
+  {
+    id: 'paxwellness',
+    name: 'Pax Health Wellness',
+    group: 'Limited',
+    type: 'Limited',
+    carrier:
+      'Not listed on the FirstEnroll Info page (plan sponsor: Shoppers Statistics & Research, Corp.)',
+    network:
+      'First Health Limited Benefit Network (NJ and NY: MagnaCare Network)',
+    assoc: 'Not listed on the FirstEnroll Info page',
+    source: '',
+    planNotes:
+      'Pax Health Wellness. Facts below are the FirstEnroll Info tab, read Dec 14 2026. Underwriter, administrator, billing name on statements and waiting periods are NOT LISTED on the portal and are not stated here.',
+    benefits: [
+      {
+        category: 'Benefits',
+        items: [
+          'Wellness exam $25 copay -- 1 visit/yr -- $150 max/visit',
+          'Preventive care $0 copay -- unlimited',
+          'Telemedicine $0 copay -- unlimited',
+          'Generic prescriptions $0 copay at participating pharmacies'
+        ]
+      }
+    ],
+    limitations: [
+      'Excluded: hospital services, surgery, specialty drugs, maternity, and other services not listed in the schedule of benefits',
+      'Summary is for marketing purposes only; see the Summary of Benefits and the certificate'
+    ],
+    waitingPeriods: ['Not listed on the FirstEnroll Info page'],
     preEx: ''
   }
 ];

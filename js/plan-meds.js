@@ -18,7 +18,7 @@ var pmRulesLoading = false;
 var pmIndex = {};
 var pmLoading = {};
 var pmWaiters = [];
-var pmState = { fam: 'smartchoice', tier: '2500', meds: [], typing: '' };
+var pmState = { fam: 'goodhealth', tier: '2', meds: [], typing: '' };
 
 // Families shown in the Meds tab plan picker. Each tier points at a plan id
 // in the rules file. A tier set to null has no drug list; its Rx line is
@@ -86,6 +86,12 @@ var PM_FAMS = [
   },
   { id: 'other', name: 'Any other plan', tiers: [['', null]] }
 ];
+
+// TDK and SmartChoice are off the Meds picker (no longer on the storefronts,
+// Dec 14 2026). Their rules stay in the rules file.
+PM_FAMS = PM_FAMS.filter(function (f) {
+  return f.id !== 'smartchoice' && f.id !== 'tdk';
+});
 
 // On Call family name + tier -> plan id in the rules file.
 function pmPlanIdForCall(famName, tier) {

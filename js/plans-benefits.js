@@ -1864,7 +1864,7 @@ var CHA_NETWORK_GUIDE = [
     name: 'First Health',
     how: 'providerlocator.firsthealth.com: enter zip code, search by doctor name or specialty.',
     notes: [
-      'SmartChoice is in-network only.',
+      'Pax Health members can also search firsthealthlbp.com or call (800) 226-5116. NJ and NY members use the MagnaCare network.',
       'WB Select and WB Choice members can also search firsthealthlbp.com or call (800) 226-5116.'
     ],
     links: [
@@ -1875,7 +1875,6 @@ var CHA_NETWORK_GUIDE = [
     ],
     plans: [
       ['Allstate Health Access', 'NEO'],
-      ['SmartChoice', 'NEO'],
       ['WB Select', 'NEO'],
       ['WB Choice', 'NEO'],
       ['Harmony Care PLUS', 'FE'],
@@ -1883,7 +1882,7 @@ var CHA_NETWORK_GUIDE = [
       ['Advanced Wellness PLUS', 'FE'],
       ['Sigma Care PLUS', 'FE'],
       ['GoodHealth (GHDP)', 'FE'],
-      ['TDK', 'FE'],
+      ['Pax Health', 'FE'],
       ['HD HealthAscent', 'PR'],
       ['RiseHealth STM', 'PR'],
       ['TVP Health', 'PR'],
@@ -2030,7 +2029,6 @@ function _ngPillsHtml(plans, q) {
     var match = q && p[0].toLowerCase().indexOf(q) !== -1;
     var label = p[0];
     var tip = '';
-    if (label === 'SmartChoice') label = 'SmartChoice (in-network only)';
     if (label === 'WB Select' || label === 'WB Choice') {
       tip =
         ' title="Members can also use firsthealthlbp.com or call (800) 226-5116"';
@@ -2671,6 +2669,21 @@ var CHA_QUICK_REF = [
     vault: ''
   },
   {
+    name: 'Pax Health',
+    platform: 'FirstEnroll',
+    type: 'Limited',
+    tiers: '1 / 2 / 3 / 4 / 5 / Wellness',
+    network:
+      'First Health Limited Benefit Network (NJ and NY members: MagnaCare Network)',
+    assoc: 'Not listed on the FirstEnroll Info page',
+    uw: 'Not listed on the FirstEnroll Info page',
+    uwLabel: 'Sponsor / underwriter',
+    claims: 'Not listed on the FirstEnroll Info page',
+    billing: 'Not confirmed (no Pax Health e-sign seen yet)',
+    vault: 'pax13',
+    script: 'Pax Health 1, 2, 3'
+  },
+  {
     name: 'TVP Health',
     platform: 'Premier',
     type: 'MEC',
@@ -2690,8 +2703,11 @@ var CHA_QUICK_REF = [
 ];
 
 // Plans pulled from the core lineup (Oct 20 and Oct 26 2026, Mey) stay
-// off Quick Reference, the same set hidden on On Call.
+// off Quick Reference, the same set hidden on On Call. TDK and SmartChoice
+// were added Dec 14 2026 (no longer on the NEO or FirstEnroll storefronts).
 var QR_HIDE = [
+  'TDK',
+  'SmartChoice',
   'AWA SimpleShield',
   'HealthEssential',
   'HealthBoost',
