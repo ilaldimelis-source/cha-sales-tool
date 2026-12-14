@@ -369,3 +369,8 @@ committed:
 
 If you find these tracked in a future commit, add them back to
 .gitignore and `git rm --cached` them out.
+
+## Retired plans (Dec 14 2026)
+
+TDK 1-5 and SmartChoice (1500/2500/3000/3500) are not on the NEO or FirstEnroll storefronts. They are hidden, not deleted. Do not re-add them to pickers. Reference text in compliance.js, training.js and docusign-walkthrough.js still mentions them and is queued for owner review.
+Bonus tiers (`ST_BONUS_TIERS`): 15/15 = $250, 20/20 = $500, 25/25 = $750, 30/30 = $1,000.

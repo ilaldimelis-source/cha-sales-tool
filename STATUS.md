@@ -119,3 +119,12 @@ GoodHealth is a self-funded employee welfare benefit plan (certificate source 11
 
 - Whether the chat panel launches with `?showchat=1`.
 - About 42 add-on plans still have no Plan Vault card.
+
+## Lineup sync, 14 December 2026 (PR #488)
+
+- TDK 1-5 and SmartChoice were gone from the NEO and FirstEnroll storefronts on 14 Dec 2026. They are hidden in the app (registry `active: false`, PD_HIDDEN_IDS, QR_HIDE, CW_DISC.hide, Meds, Scripts tab, Network Guide). Data and script text are kept.
+- Pax Health 1-5 and Wellness added from the FirstEnroll Info tab. Underwriter, administrator, billing name and waits are not published there, so they show as not listed.
+- Bonus tiers: 15/15 = $250, 20/20 = $500, 25/25 = $750, 30/30 = $1,000.
+- Portal checks on 14 Dec 2026: every NEO add-on price in `data/addons.json` that has a portal page matches the page; every FirstEnroll AME, AD&D, Critical Illness, GHDP Dental-Vision and Complete Care Max price matches. FirstEnroll pages for Better, Compass and Complete Care Select/Plus/Pro were not found as product pages. Premier add-ons and Premier plan prices were not checked. Plan benefit grids were not re-read.
+- Networks match the portal Info text for Harbor, Pinnacle, Galena, SmartHealth, Allstate STM (Aetna Open Choice), Pax and the First Health / Limited Benefit Network plans.
+- Billing statement names are not shown on any portal Info page. They stay as the owner-confirmed values until a real e-sign or statement shows otherwise.
